@@ -85,6 +85,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0190-reverse-bits](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0190-reverse-bits) |
 ## Linked List
 |  |
 | ------- |
@@ -129,6 +130,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0136-single-number) |
+| [0190-reverse-bits](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0190-reverse-bits) |
 ## Backtracking
 |  |
 | ------- |
