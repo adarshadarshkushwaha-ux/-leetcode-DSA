@@ -57,6 +57,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0118-pascals-triangle](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0217-contains-duplicate) |
@@ -65,6 +66,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | ------- |
 | [0001-two-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0128-longest-consecutive-sequence](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0290-word-pattern](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0290-word-pattern) |
@@ -188,4 +190,8 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
