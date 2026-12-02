@@ -122,6 +122,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0089-gray-code) |
 | [0189-rotate-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0189-rotate-array) |
 ## Sorting
 |  |
@@ -131,12 +132,14 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0089-gray-code](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0190-reverse-bits) |
 ## Backtracking
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0039-combination-sum) |
+| [0089-gray-code](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0089-gray-code) |
 | [0095-unique-binary-search-trees-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
 ## Greedy
 |  |
