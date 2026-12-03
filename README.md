@@ -74,6 +74,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0290-word-pattern](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0290-word-pattern) |
 ## Sliding Window
 |  |
@@ -102,6 +103,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0027-remove-element) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -112,6 +114,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0095-unique-binary-search-trees-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0118-pascals-triangle](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0118-pascals-triangle) |
@@ -201,4 +204,8 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
