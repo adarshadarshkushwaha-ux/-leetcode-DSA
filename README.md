@@ -126,6 +126,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0089-gray-code) |
 | [0189-rotate-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0189-rotate-array) |
