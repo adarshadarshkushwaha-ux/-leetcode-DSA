@@ -51,6 +51,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0004-median-of-two-sorted-arrays](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0039-combination-sum) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0088-merge-sorted-array) |
@@ -85,6 +86,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0035-search-insert-position](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0035-search-insert-position) |
 ## Divide and Conquer
 |  |
 | ------- |
