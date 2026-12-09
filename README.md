@@ -122,6 +122,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0005-longest-palindromic-substring](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0095-unique-binary-search-trees-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
+| [0096-unique-binary-search-trees](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0118-pascals-triangle](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -132,6 +133,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0009-palindrome-number](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0089-gray-code) |
+| [0096-unique-binary-search-trees](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0189-rotate-array) |
 ## Sorting
 |  |
@@ -159,6 +161,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
+| [0096-unique-binary-search-trees](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0112-path-sum) |
@@ -178,6 +181,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
+| [0096-unique-binary-search-trees](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0112-path-sum) |
@@ -210,6 +214,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
+| [0096-unique-binary-search-trees](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 ## Union-Find
 |  |
 | ------- |
