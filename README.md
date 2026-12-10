@@ -53,6 +53,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0027-remove-element](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0040-combination-sum-ii) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0118-pascals-triangle) |
@@ -150,6 +151,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0040-combination-sum-ii) |
 | [0089-gray-code](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0089-gray-code) |
 | [0095-unique-binary-search-trees-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
 ## Greedy
