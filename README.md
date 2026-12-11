@@ -169,6 +169,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0112-path-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -178,6 +179,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0112-path-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
@@ -189,6 +191,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0112-path-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
 ## DP on Trees
 |  |
 | ------- |
@@ -204,6 +207,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
