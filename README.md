@@ -77,6 +77,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0005-longest-palindromic-substring) |
+| [0020-valid-parentheses](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0058-length-of-last-word) |
 | [0290-word-pattern](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0290-word-pattern) |
@@ -205,6 +206,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
@@ -245,4 +247,8 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
