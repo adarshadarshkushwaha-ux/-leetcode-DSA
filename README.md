@@ -80,6 +80,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0020-valid-parentheses](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0058-length-of-last-word) |
+| [0257-binary-tree-paths](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0290-word-pattern) |
 ## Sliding Window
 |  |
@@ -155,6 +156,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0040-combination-sum-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0040-combination-sum-ii) |
 | [0089-gray-code](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0089-gray-code) |
 | [0095-unique-binary-search-trees-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
+| [0257-binary-tree-paths](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0257-binary-tree-paths) |
 ## Greedy
 |  |
 | ------- |
@@ -172,6 +174,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0124-binary-tree-maximum-path-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0257-binary-tree-paths) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -183,6 +186,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0124-binary-tree-maximum-path-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0257-binary-tree-paths) |
 ## Binary Tree
 |  |
 | ------- |
@@ -196,6 +200,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0124-binary-tree-maximum-path-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0257-binary-tree-paths) |
 ## DP on Trees
 |  |
 | ------- |
