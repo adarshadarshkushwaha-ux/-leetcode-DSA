@@ -63,6 +63,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0136-single-number](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0217-contains-duplicate) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -131,6 +132,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Math
 |  |
 | ------- |
@@ -261,4 +263,12 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0020-valid-parentheses) |
+## Prefix Sum
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
