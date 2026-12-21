@@ -145,12 +145,14 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0089-gray-code](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0189-rotate-array) |
+| [3536-maximum-product-of-two-digits](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3536-maximum-product-of-two-digits) |
 ## Sorting
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0217-contains-duplicate) |
+| [3536-maximum-product-of-two-digits](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3536-maximum-product-of-two-digits) |
 ## Bit Manipulation
 |  |
 | ------- |
