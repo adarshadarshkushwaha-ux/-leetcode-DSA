@@ -146,6 +146,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0089-gray-code](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0319-bulb-switcher) |
 | [3536-maximum-product-of-two-digits](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3536-maximum-product-of-two-digits) |
 ## Sorting
 |  |
@@ -286,4 +287,8 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
