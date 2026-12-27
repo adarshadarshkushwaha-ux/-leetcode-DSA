@@ -86,6 +86,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0058-length-of-last-word](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0058-length-of-last-word) |
 | [0257-binary-tree-paths](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0290-word-pattern) |
+| [3894-traffic-signal-color](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -148,6 +149,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0189-rotate-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0319-bulb-switcher) |
 | [3536-maximum-product-of-two-digits](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3536-maximum-product-of-two-digits) |
+| [3894-traffic-signal-color](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -291,4 +293,8 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0319-bulb-switcher) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
