@@ -66,6 +66,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0217-contains-duplicate](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3731-find-missing-elements](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -75,6 +76,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0141-linked-list-cycle](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0290-word-pattern](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0290-word-pattern) |
+| [3731-find-missing-elements](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3731-find-missing-elements) |
 ## String
 |  |
 | ------- |
@@ -158,6 +160,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0217-contains-duplicate](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3536-maximum-product-of-two-digits) |
+| [3731-find-missing-elements](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3731-find-missing-elements) |
 ## Bit Manipulation
 |  |
 | ------- |
