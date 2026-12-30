@@ -65,6 +65,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0189-rotate-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3731-find-missing-elements](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3731-find-missing-elements) |
 ## Hash Table
@@ -76,6 +77,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0141-linked-list-cycle](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0290-word-pattern](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0290-word-pattern) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3731-find-missing-elements](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3731-find-missing-elements) |
 ## String
 |  |
@@ -88,6 +90,7 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 | [0058-length-of-last-word](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0058-length-of-last-word) |
 | [0257-binary-tree-paths](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/0290-word-pattern) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
@@ -300,4 +303,8 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/3894-traffic-signal-color) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
