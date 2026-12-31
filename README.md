@@ -307,4 +307,8 @@ Every solved problem represents a step forward in my learning journey. I aim to 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/adarshadarshkushwaha-ux/-leetcode-DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
